@@ -2,6 +2,10 @@
 
 This is a centralized project managed by LITS that provides a Dockerized environment for research projects to use as a starting template that that can be extended. 
 
+This project was developed in response to [a request from the Mount Holyoke College Sociology Data Lab ](https://docs.google.com/document/d/1aEAwJX2ccDEbcrMphFKG6Z8XaFU-yQ4xG-hqFXWdCT0/edit) for assistance in creating a standardized and reproducible data science research environment. 
+
+The template repository was developed by [Abby Drury](https://lits.mtholyoke.edu/about-lits/staff/abby-drury) in the [Academic Technologies department in LITS](https://lits.mtholyoke.edu/about-lits/departments/technology-infrastructure-systems-support/academic-technologies) in consultation with [Benjamin Gebre-Medhin](https://www.mtholyoke.edu/directory/faculty-staff/benjamin-gebre-medhin) from the Department of Sociology and Anthropology and the Data Science Committee.
+
 
 # Requirements
 
@@ -15,15 +19,10 @@ Researchers should be able to:
 - Stop and start the Docker container in a reasonable time period; building the container may take longer
 - Ideally, also pull any changes from this parent repository into their child projects if needed
 
+
+***
+
 # docker-data-science-environment/README.md
-
-# Docker for Data Science environment
-
-This project was developed in response to [a request from the Mount Holyoke College Sociology Data Lab ](https://docs.google.com/document/d/1aEAwJX2ccDEbcrMphFKG6Z8XaFU-yQ4xG-hqFXWdCT0/edit) for assistance in creating a standardized and reproducible data science research environment. 
-
-The template repository was developed by [Abby Drury](https://lits.mtholyoke.edu/about-lits/staff/abby-drury) in the [Academic Technologies department in LITS](https://lits.mtholyoke.edu/about-lits/departments/technology-infrastructure-systems-support/academic-technologies) in consultation with [Benjamin Gebre-Medhin](https://www.mtholyoke.edu/directory/faculty-staff/benjamin-gebre-medhin) from the Department of Sociology and Anthropology and the Data Science Committee.
-
-
 
 ## Implementation notes
 
@@ -128,6 +127,8 @@ This contains reminders of how to interact with your environment.
 ### `SETTING-UP-YOUR-PROJECT.md`
 
 This contains instructions on how to clone the template repository, create and connect your own GitHub repository to your project, customize your environment, and build / bring up JupyterLab for the first time.
+
+***
 
 # SETTING-UP-YOUR-PROJECT.md
 
@@ -268,6 +269,7 @@ This makes the current state of your environment available to other collaborator
 See [interacting with JupyterLab / Docker every day](QUICKSTART.md#interacting-with-jupyterlab--docker-every-day).
 
 
+***
 
 # QUICKSTART.md
 
@@ -378,6 +380,7 @@ If you change the requirements, you will need to [install packages and extension
 To install packages and extensions, you must [rebuild and restart the container](SETTING-UP-YOUR-PROJECT.md#3-build-and-bring-up-jupyterlab).
 
 
+***
 
 # ADVANCED-WORK-WITH-PARENT-TEMPLATE.md
 
@@ -416,76 +419,7 @@ Occasionally, the template repository may change. If it does, you can elect to i
 1. You can't. [Open an issue on the template repository](https://github.com/mtholyoke/docker-data-science-environment/issues) to inquire about global changes.
 
 
-
-# Environment/README.md
-
-# Docker-based Data Science environment
-
-This project was developed in response to [a request from the Mount Holyoke College Sociology Data Lab to LITS](https://docs.google.com/document/d/1aEAwJX2ccDEbcrMphFKG6Z8XaFU-yQ4xG-hqFXWdCT0/edit) for assistance in creating a standardized and reproducible data science research environment.
-
-
-## Prerequisites
-
-This project requires you to install [Docker](https://www.docker.com/), and uses Docker Compose. 
-
-Please ensure that your version of Docker includes Docker Compose version 2.0+. If you have a recentish version of Docker, you probably already do. You can check this by running `docker compose version`.
-
-
-### Very basic Docker level-setting
-
-[Docker](https://simple.wikipedia.org/wiki/Docker_(software)) is a technology that bundles a software program with all of the other software that application needs to run, such as an operating system, third-party software libraries, etc (hat tip: Simple Wikipedia).
-
-A Docker _service_ is provided by one or more Docker _containers_ that run some application code. A Docker _container_ is created based on a Docker _image_.
-
-#### What? 
-
-When this document refers to the "container", it means "the instance of JupyterLab that is running in Docker on your computer/host machine". 
-
-The concept of a Docker image is a little bit more complicated, but it's basically a blueprint that Docker uses when instantiating/creating a container. An image is typically defined in a file called `Dockerfile`. A `Dockerfile` can begin by including another image as its base that it then extends to add additional functionality (ours does this). 
-
-The `Dockerfile` can be further configured by adding another file to enable the `docker compose` tool, which is typically named `compose.yml`. 
-
-`docker compose` is a tool that is (now) included with a basic Docker installation that provides some additional scaffolding around the base `docker` commands to make things a little easier to deal with.
-
-You can find out more about the specific files in the ["Project structure"](#project-structure) section of this document and in the comments within each file.
-
-##### But you also mentioned Docker services earlier, what are those?
-
-There is another thing called a Docker _service_. We have a pretty simple Docker use-case (in that we're probably not going to need highly scalable deployment), so we will probably run a single _service_ that runs in a single _container_ that is based on a single _image_. 
-
-You can understand _services_ and _containers_ as basically identical for now.
-
-
-###### But what _are_ they?
-
-You could use Docker Swarm/Kubernetes/etc to run multiple Docker _containers_ that all use the same Docker _image_ -- together, those containers each provide distributed access to a Docker _service_. This means that in a Swarm/Kubernetes installation, a single service could have multiple containers handling requests in parallel. The collections of identical containers have different names in Swarm and Kubernetes ("pods", "swarms", etc). 
-
-Kubernetes and Docker Swarm are ways to orchestrate your containers and they automagically manage request loads and spin up/cull containers and their associated resources as needed.
-
-However, that level of complexity is likely unnecessary for this use.
-
-
-## Structure
-
-
-### `compose.yml`
-
-This file defines the configuration for the Docker part of the environment. The container is based on the [`jupyter/datascience-notebook`](https://jupyter-docker-stacks.readthedocs.io/en/latest/using/selecting.html#jupyter-datascience-notebook) image, maps the project directory on your host machine to `/home/jovyan` in the container, and runs `finish-setup.sh`.
-
-
-### [`requirements.txt`](requirements.txt), [`r-packages.R`](r-packages.R), and [`jupyter-extensions.csv`](jupyter-extensions.csv)
-
-This is where you specify what packages need to be installed.
-
-
-### [`install-jupyter-extensions.sh`](install-jupyter-extensions.sh)
-
-This script installs the JupyterLab extensions, and is run by the `Dockerfile`.
-
-
-### [`jupyter_server_config.py`](jupyter_server_config.py)
-
-This is where you can make changes to the Jupyter server configuration. By default, it sets the JupyterLab UI to launch in the `analysis` folder of the main project and removes server authentication since this project is only meant to be run on a researcher's computer and not in a shared or production environment.
+***
 
 # Data/README.md
 
@@ -505,6 +439,8 @@ These files are shared between the Docker container and your computer/the host m
 ### `.gitignore`
 
 A classic [`.gitignore`](https://git-scm.com/docs/gitignore) file for specifying what files Git should consider as not eligible for version control. This is how we exclude autosave information from our repository.
+
+***
 
 # Analysis/README.md
 
