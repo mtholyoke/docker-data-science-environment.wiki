@@ -5,38 +5,22 @@ You'll need some special commands in order to actually use the JupyterLab in Doc
 These commands assume that you:
 - Already have Docker running.
 - Have at some point previously [build and brought up JupyterLab](https://github.com/mtholyoke/docker-data-science-environment/tree/main/environment#building-starting-and-stopping-a-container) for your environment.
-- Know the `SERVICE_NAME`, `CONTAINER_NAME`, and `PORT_NUMBER` for your project
+- [Know the `SERVICE_NAME`, `CONTAINER_NAME`, and `PORT_NUMBER` for your project](/mtholyoke/docker-data-science-environment/wiki#getting-your-service-name-container-name-and-port).
 - Have opened a shell and `cd`ed to the root directory for this project, which is the directory in which this file resides.
 
 
-### Stop JupyterLab
+## Stop and start JupyterLab
 
-1. **IMPORTANT:** Before you stop JupyterLab, make sure that you've [added any new packages or extensions to the configuration](#add-packages-and-extensions). If you've made changes to packages or extensions directly in JupyterLab without migrating those changes to the configuration, you will not be able to share those changes and may lose those changes yourself.
+[Instructions on stopping and starting JupyterLab can be found here](https://github.com/mtholyoke/docker-data-science-environment/tree/main/environment#building-starting-and-stopping-a-container).
 
-1. To stop the JupyterLab Docker container, at the command line:
-    ```bash
-    docker compose -f environment/compose.yml stop
-    ```
-
-
-### Start JupyterLab after stopping it
-
-1. To start the JupyterLab Docker container, at the command line:
-    ```bash
-    docker compose -f environment/compose.yml start
-    ```
-
-1. When it's done spinning up, the container will be accessible at `http://localhost:PORT_NUMBER/` (eg. http://localhost:10000).
-
-
-### View the Docker container logs
+## View the Docker container logs
 
 1. To view the Docker container logs, at the command line:
     ```bash
     docker logs -f CONTAINER_NAME
     ```
 
-    If you have trouble with this command, [double check your container name](README.md#finding-the-container_name).
+    If you have trouble with this command, [double check your container name](https://github.com/mtholyoke/docker-data-science-environment/wiki#getting-your-service-name-container-name-and-port).
 
 1. You can exit the logs using the key command `control+c` (also sometimes written as `^C`).
 
@@ -47,15 +31,11 @@ These commands assume that you:
 
 ### Python package requirements
 
-Python package requirements can be specified in `environment/requirements.txt`. This is a classic [`requirements.txt`](https://pip.pypa.io/en/stable/reference/requirements-file-format/).
-
-For reproducibility, you should specify the version of the package to the exact version you are using when you add packages to the requirements file:
-```python
-packageName==packageVersion
-```
-
-If you change the requirements, you will need to [install packages and extensions](#install-packages-and-extensions) in order for those changes to take effect.
-
+1. In `environment/requirements.txt`, add the package and version. This is a classic [`requirements.txt`](https://pip.pypa.io/en/stable/reference/requirements-file-format/):
+    ```python
+    packageName==packageVersion
+    ```
+1. [Install packages and extensions](#install-packages-and-extensions).
 
 ### R package requirements
 
@@ -88,4 +68,4 @@ If you change the requirements, you will need to [install packages and extension
 
 ### Install packages and extensions
 
-To install packages and extensions, you must [rebuild and restart the container](SETTING-UP-YOUR-PROJECT.md#3-build-and-bring-up-jupyterlab).
+You need to [rebuild the container](https://github.com/mtholyoke/docker-data-science-environment/tree/main/environment#building-starting-and-stopping-a-container) in order for package changes to take effect.
