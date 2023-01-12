@@ -15,8 +15,9 @@ Researchers should be able to:
 - Stop and start the Docker container in a reasonable time period; building the container may take longer
 - Ideally, also pull any changes from this parent repository into their child projects if needed
 
+# Environment/README.md
 
-# Docker-based Data Science environment - Environment/README.md
+# Docker-based Data Science environment
 
 This project was developed in response to [a request from the Mount Holyoke College Sociology Data Lab to LITS](https://docs.google.com/document/d/1aEAwJX2ccDEbcrMphFKG6Z8XaFU-yQ4xG-hqFXWdCT0/edit) for assistance in creating a standardized and reproducible data science research environment.
 
