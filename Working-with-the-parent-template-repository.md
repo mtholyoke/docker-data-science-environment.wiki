@@ -1,10 +1,8 @@
-# Working with the parent template
-
 Occasionally, the template repository may change. If it does, you can elect to ignore the changes, or you can elect to bring those changes into your project.
 
 
 
-## Pulling changes from the parent template into your project
+# Pulling changes from the parent template into your project
 
 1. Change directory into your project:
     ```bash
@@ -28,7 +26,7 @@ Occasionally, the template repository may change. If it does, you can elect to i
 
 
 
-## Pushing changes to the parent template
+# Pushing changes to the parent template
 
 1. You can't. [Open an issue on the template repository](https://github.com/mtholyoke/docker-data-science-environment/issues) to inquire about global changes.
 
