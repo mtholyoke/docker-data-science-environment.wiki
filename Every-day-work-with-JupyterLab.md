@@ -1,5 +1,3 @@
-# Interacting with JupyterLab / Docker every day
-
 You'll need some special commands in order to actually use the JupyterLab in Docker.
 
 These commands assume that you:
@@ -9,11 +7,11 @@ These commands assume that you:
 - Have opened a shell and `cd`ed to the root directory for this project, which is the directory in which this file resides.
 
 
-## Stop and start JupyterLab
+# Stop and start JupyterLab
 
 [Instructions on stopping and starting JupyterLab can be found here](https://github.com/mtholyoke/docker-data-science-environment/tree/main/environment#building-starting-and-stopping-a-container).
 
-## View the Docker container logs
+# View the Docker container logs
 
 1. To view the Docker container logs, at the command line:
     ```bash
@@ -26,10 +24,10 @@ These commands assume that you:
 
 
 
-## Add packages and extensions
+# Add packages and extensions
 
 
-### Python package requirements
+## Python package requirements
 
 1. In `environment/requirements.txt`, add the package and version. This is a classic [`requirements.txt`](https://pip.pypa.io/en/stable/reference/requirements-file-format/):
     ```python
@@ -37,7 +35,7 @@ These commands assume that you:
     ```
 1. [Install packages and extensions](#install-packages-and-extensions).
 
-### R package requirements
+## R package requirements
 
 1. Find the package on cran.r-project.org (eg: https://cran.r-project.org/package=XML)
 1. Find the appropriate version of the package, either in the "Package source" link or on the "Old sources" archive page.
@@ -51,7 +49,7 @@ These commands assume that you:
 **HINT:** If the most recent version of the package won't install, you can figure out the most recent compatible version by running `packages.install("package-name")` in an R notebook in JupyterLab, then running `packageVersion("package-name")`. Then, be sure to find that version on cran.r-project.org and add that version of the package to `environments/r-packages.R`.
 
 
-### JupyterLab extensions
+## JupyterLab extensions
 
 1. Find the extension and version that you want.
 1. Add the extension name and version to `environment/jupyter-extensions.txt` as a new line.
@@ -66,6 +64,6 @@ These commands assume that you:
 1. [Install packages and extensions](#install-packages-and-extensions).
 
 
-### Install packages and extensions
+## Install packages and extensions
 
 You need to [rebuild the container](https://github.com/mtholyoke/docker-data-science-environment/tree/main/environment#building-starting-and-stopping-a-container) in order for package changes to take effect.
