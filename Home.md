@@ -60,3 +60,26 @@ You could use Docker Swarm/Kubernetes/etc to run multiple Docker _containers_ th
 Kubernetes and Docker Swarm are ways to orchestrate your containers and they automagically manage request loads and spin up/cull containers and their associated resources as needed.
 
 However, that level of complexity is likely unnecessary for this use.
+
+
+## Structure
+
+
+### `compose.yml`
+
+This file defines the configuration for the Docker part of the environment. The container is based on the [`jupyter/datascience-notebook`](https://jupyter-docker-stacks.readthedocs.io/en/latest/using/selecting.html#jupyter-datascience-notebook) image, maps the project directory on your host machine to `/home/jovyan` in the container, and runs `finish-setup.sh`.
+
+
+### [`requirements.txt`](requirements.txt), [`r-packages.R`](r-packages.R), and [`jupyter-extensions.csv`](jupyter-extensions.csv)
+
+This is where you specify what packages need to be installed.
+
+
+### [`install-jupyter-extensions.sh`](install-jupyter-extensions.sh)
+
+This script installs the JupyterLab extensions, and is run by the `Dockerfile`.
+
+
+### [`jupyter_server_config.py`](jupyter_server_config.py)
+
+This is where you can make changes to the Jupyter server configuration. By default, it sets the JupyterLab UI to launch in the `analysis` folder of the main project and removes server authentication since this project is only meant to be run on a researcher's computer and not in a shared or production environment.
