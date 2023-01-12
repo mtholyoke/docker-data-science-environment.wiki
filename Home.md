@@ -16,7 +16,7 @@ Researchers should be able to:
 - Ideally, also pull any changes from this parent repository into their child projects if needed
 
 
-# Docker-based Data Science environment **From Environment README.md**
+# Docker-based Data Science environment - Environment/README.md
 
 This project was developed in response to [a request from the Mount Holyoke College Sociology Data Lab to LITS](https://docs.google.com/document/d/1aEAwJX2ccDEbcrMphFKG6Z8XaFU-yQ4xG-hqFXWdCT0/edit) for assistance in creating a standardized and reproducible data science research environment.
 
@@ -83,3 +83,22 @@ This script installs the JupyterLab extensions, and is run by the `Dockerfile`.
 ### [`jupyter_server_config.py`](jupyter_server_config.py)
 
 This is where you can make changes to the Jupyter server configuration. By default, it sets the JupyterLab UI to launch in the `analysis` folder of the main project and removes server authentication since this project is only meant to be run on a researcher's computer and not in a shared or production environment.
+
+# Data/README.md
+
+This is where your data should live. Within JupyterLab, you will see this available as `data/`.
+
+
+## **TODO**
+Researchers should explain any further structure or details about this area of the project here.
+
+
+
+## File structure
+
+These files are shared between the Docker container and your computer/the host machine.
+
+
+### `.gitignore`
+
+A classic [`.gitignore`](https://git-scm.com/docs/gitignore) file for specifying what files Git should consider as not eligible for version control. This is how we exclude autosave information from our repository.
