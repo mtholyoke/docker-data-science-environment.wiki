@@ -1,6 +1,9 @@
 # So how does this repository relate to my project repository?
 
-If you [created your project repository using the instructions in this wiki](https://github.com/mtholyoke/docker-data-science-environment/wiki/Faculty-Lead-researchers:-Setting-up-a-new-project-environment-to-share-amongst-a-research-team), then your project repository remains connected to this parent template repository. This article called [Propagating Git Template Changes Downstream](https://www.mslinn.com/blog/2020/11/30/propagating-git-template-changes.html) has a visual representation that might help conceptualize the connections. In this image:
+If you [created your project repository using the instructions in this wiki](https://github.com/mtholyoke/docker-data-science-environment/wiki/Faculty-Lead-researchers:-Setting-up-a-new-project-environment-to-share-amongst-a-research-team), then your project repository remains connected to this parent template repository. This article called [Propagating Git Template Changes Downstream](https://www.mslinn.com/blog/2020/11/30/propagating-git-template-changes.html) has a visual representation that might help conceptualize the connections. 
+![](https://www.mslinn.com/blog/images/gitTemplates/gitTemplates.webp)
+
+In this image:
 1. The "hosted upstream repository" is this parent repository, as hosted on GitHub
 1. The "local upstream repository" isn't something that researchers will ever see or interact with. This is where LITS works when making changes to the parent repository.
 1. The "hosted downstream repository" is your project repository, as hosted on GitHub, GitLab, etc.
