@@ -26,13 +26,13 @@ Researchers should be able to:
 
 # Getting started
 
-- Need to create a new project? [Set up a brand new environment and repository from this template for your project / team](SETTING-UP-YOUR-PROJECT.md).
+- Need to create a new project? [Set up a brand new environment and repository from this template for your project / team](https://github.com/mtholyoke/docker-data-science-environment/wiki/Faculty-Lead-researchers:-Setting-up-a-new-project-environment-to-share-amongst-a-research-team).
 
-- Someone already set up an environment for your project? Clone their repository, then [build and bring up JupyterLab](SETTING-UP-YOUR-PROJECT.md#3-build-and-bring-up-jupyterlab).
+- Someone already set up an environment for your project? Clone their repository, then [build and bring up JupyterLab](https://github.com/mtholyoke/docker-data-science-environment/wiki/Faculty-Lead-researchers:-Setting-up-a-new-project-environment-to-share-amongst-a-research-team#4-build-and-bring-up-jupyterlab).
 
-- Previously cloned the repository for your project and just need a refresher? Check out the [quickstart guide](QUICKSTART.md).
+- Previously cloned the repository for your project and just need a refresher? Check out the [quickstart guide](https://github.com/mtholyoke/docker-data-science-environment/wiki/Every-day-work-with-JupyterLab).
 
-- Already have a cloned project and want to pull in more recent changes from the template repository? Take a look at [the instructions for working with the template repository](ADVANCED-WORK-WITH-PARENT-TEMPLATE.md)
+- Already have a cloned project and want to pull in more recent changes from the template repository? Take a look at [the instructions for working with the template repository](https://github.com/mtholyoke/docker-data-science-environment/wiki/Advanced-topic-for-faculty-lead-researchers:-Working-with-the-parent-template-repository)
 
 ***
 
@@ -43,7 +43,7 @@ You will see references to `SERVICE_NAME`, `CONTAINER_NAME`, and `PORT_NUMBER` t
 
 ## Getting your service name, container name, and port
 
-Throughout the [QUICKSTART document](QUICKSTART.md), you wil see references to `SERVICE_NAME`, `CONTAINER_NAME`, and `PORT_NUMBER`. In your project repository, you may wish to find and replace these references with the relevant values for readability.
+Throughout the wiki, you wil see references to `SERVICE_NAME`, `CONTAINER_NAME`, and `PORT_NUMBER`. In your project repository, you may wish to find and replace these references with the relevant values for readability.
 
 ### Finding the SERVICE_NAME
 
@@ -109,9 +109,9 @@ A classic [`.gitignore`](https://git-scm.com/docs/gitignore) file for specifying
 
 This is where the Docker, Python package, and Jupyter server configuration live. You can generally ignore most of it, but there are 4 files to be aware of.
 
-- Python packages are specified in `environment/requirements.txt`. See [Python package requirements](QUICKSTART.md#python-package-requirements) for more details.
-- R packages are specified in `environment/r-packages.R`. See [R package requirements](QUICKSTART.md#r-package-requirements) for more details.
-- JupyterLab extensions are specified in `environment/jupyter-extensions.csv`. See [JupyterLab extension requirements](QUICKSTART.md#jupyterlab-extensions) for more details.
+- Python packages are specified in `environment/requirements.txt`. See [Python package requirements](https://github.com/mtholyoke/docker-data-science-environment/wiki/Every-day-work-with-JupyterLab#python-package-requirements) for more details.
+- R packages are specified in `environment/r-packages.R`. See [R package requirements](https://github.com/mtholyoke/docker-data-science-environment/wiki/Every-day-work-with-JupyterLab#r-package-requirements) for more details.
+- JupyterLab extensions are specified in `environment/jupyter-extensions.csv`. See [JupyterLab extension requirements](https://github.com/mtholyoke/docker-data-science-environment/wiki/Every-day-work-with-JupyterLab#jupyterlab-extensions) for more details.
 - Jupyter server configuration can be managed in `environment/jupyter_server_config.py`. You probably won't need to modify this, but it's good to know about.
 
 ***
