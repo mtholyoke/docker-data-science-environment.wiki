@@ -10,7 +10,7 @@ This project is set up to save the environment (JupyterLab, notebooks, and R/Pyt
 
 ***
 
-# Requirements
+# Functional requirements that shaped the development of this project
 
 Researchers should be able to:
 - Add their required Python/R packages and/or application extensions to Jupyter
