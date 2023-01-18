@@ -2,7 +2,13 @@ To set up a project that you can share amongst your team using GitHub, there are
 
 
 
-## Prerequisites
+# Things to know about this project
+
+This project is set up to save the environment (JupyterLab, notebooks, and R/Python packages) for the project. It is _not_ set up to keep autosave information or other [dotfiles](https://en.wikipedia.org/wiki/Hidden_file_and_hidden_directory) that are understood as incidental and unrelated to the reproducibility of the research results.
+
+
+
+# Prerequisites
 
 1. You must have a GitHub account, and your GitHub account must have access to [the template repository](https://github.com/mtholyoke/docker-data-science-environment/). 
     1. If you're reading this, you're all set.
@@ -14,7 +20,7 @@ To set up a project that you can share amongst your team using GitHub, there are
 
 
 
-## 1. Initially cloning the template to a your own project
+# 1. Initially cloning the template to a your own project
 
 1. On your computer, choose where you will save this project. In your command-line interface/terminal, change to the place where you will save the project (eg `~/Projects`):
     ```bash
@@ -71,25 +77,25 @@ To set up a project that you can share amongst your team using GitHub, there are
 
 
 
-## 2. Configure your specific environment
+# 2. Configure your specific environment
 
 1. Before you [build and bring up JupyterLab](#4-build-and-bring-up-jupyterlab), edit `environment/compose.yml` and change:
     1. The service name from `datascience-notebook` to something else, possibly `your-project-name` for simplicity. This will be the base of the Docker container's name. Do not use spaces, instead use hyphens (`-`) or underscores (`_`).
     1. The first half of the port entry from `10000` to something else - I suggest incrementing by one each time (eg `10001`, `10002`, etc).
 
 
-## 3. Add packages and extensions to your JupyterHub environment
+# 3. Add packages and extensions to your JupyterHub environment
 
 1. This is a good time to [specify your packages and extensions](https://github.com/mtholyoke/docker-data-science-environment/wiki/Every-day-work-with-JupyterLab#add-packages-and-extensions), if you already know what you need.
 
 
-## 4. Build and bring up JupyterLab 
+# 4. Build and bring up JupyterLab 
 
 1. It's time to [build and bring up JupyterLab](https://github.com/mtholyoke/docker-data-science-environment/tree/main/environment#building-starting-and-stopping-a-container).
 
 
 
-## 5. Preserve your new project / environment
+# 5. Preserve your new project / environment
 
 1. Add and commit the changes to your project:
     ```bash
@@ -106,6 +112,6 @@ This makes the current state of your environment available to other collaborator
 
 
 
-## 7. Use JupyterLab
+# 6. Use JupyterLab
 
 1. Now you're ready to do [Every day work with JupyterLab](https://github.com/mtholyoke/docker-data-science-environment/wiki/Every-day-work-with-JupyterLab).
