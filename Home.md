@@ -4,7 +4,9 @@ This is a centralized project managed by LITS that provides a Dockerized environ
 
 This project was developed in response to [a request from the Mount Holyoke College Sociology Data Lab ](https://docs.google.com/document/d/1aEAwJX2ccDEbcrMphFKG6Z8XaFU-yQ4xG-hqFXWdCT0/edit) for assistance in creating a standardized and reproducible data science research environment. 
 
-The template repository was developed by [Abby Drury](https://lits.mtholyoke.edu/about-lits/staff/abby-drury) in the [Academic Technologies department in LITS](https://lits.mtholyoke.edu/about-lits/departments/technology-infrastructure-systems-support/academic-technologies) in consultation with [Benjamin Gebre-Medhin](https://www.mtholyoke.edu/directory/faculty-staff/benjamin-gebre-medhin) from the Department of Sociology and Anthropology and the Data Science Committee.
+The template repository was developed by [Abby Drury](https://lits.mtholyoke.edu/about-lits/staff/abby-drury) in the [Academic Technologies department in LITS](https://lits.mtholyoke.edu/about-lits/departments/technology-infrastructure-systems-support/academic-technologies) in consultation with [Sarah Oelker](https://lits.mtholyoke.edu/about-lits/staff/sarah-oelker) in the [Educational Technology department in LITS](https://lits.mtholyoke.edu/about-lits/departments/research-instructional-support/educational-technology) and [Benjamin Gebre-Medhin](https://www.mtholyoke.edu/directory/faculty-staff/benjamin-gebre-medhin) from the Department of Sociology and Anthropology and the Data Science Committee.
+
+LITS offers this standardized environment through collaboration with data science faculty at the College. User support is limited and users of this environment should be prepared to use widely available training materials, such as the LinkedIn Learning subscription available through LITS E-Resources, to get up to speed on Docker and JupyterHub as needed. [Issue reports](https://github.com/mtholyoke/docker-data-science-environment/issues) and [pull requests](https://github.com/mtholyoke/docker-data-science-environment/pulls) are welcome.
 
 ***
 
