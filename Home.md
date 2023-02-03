@@ -6,7 +6,16 @@ This project was developed in response to [a request from the Mount Holyoke Coll
 
 The template repository was developed by [Abby Drury](https://lits.mtholyoke.edu/about-lits/staff/abby-drury) in the [Academic Technologies department in LITS](https://lits.mtholyoke.edu/about-lits/departments/technology-infrastructure-systems-support/academic-technologies) in consultation with [Sarah Oelker](https://lits.mtholyoke.edu/about-lits/staff/sarah-oelker) in the [Educational Technology department in LITS](https://lits.mtholyoke.edu/about-lits/departments/research-instructional-support/educational-technology) and [Benjamin Gebre-Medhin](https://www.mtholyoke.edu/directory/faculty-staff/benjamin-gebre-medhin) from the Department of Sociology and Anthropology and the Data Science Committee.
 
-LITS offers this standardized environment through collaboration with data science faculty at the College. User support is limited and users of this environment should be prepared to use widely available training materials, such as the LinkedIn Learning subscription available through LITS E-Resources, to get up to speed on Docker and JupyterHub as needed. [Issue reports](https://github.com/mtholyoke/docker-data-science-environment/issues) and [pull requests](https://github.com/mtholyoke/docker-data-science-environment/pulls) are welcome.
+*** 
+
+# Need more help?
+
+While we endeavor to make this documentation as helpful as possible, sometimes documentation is not enough.
+
+- For assistance with a specific environment that uses this template repository, contact your project sponsor or lead researcher.
+
+- LITS offers this standardized environment through collaboration with data science faculty at the College. User support is limited and users of this environment should be prepared to use widely available training materials, such as the LinkedIn Learning subscription available through LITS E-Resources, to get up to speed on Docker and JupyterHub as needed. [Issue reports](https://github.com/mtholyoke/docker-data-science-environment/issues) and [pull requests](https://github.com/mtholyoke/docker-data-science-environment/pulls) are welcome.
+
 
 ***
 
@@ -113,13 +122,3 @@ This is where the Docker, Python package, and Jupyter server configuration live.
 - R packages are specified in `environment/r-packages.R`. See [R package requirements](https://github.com/mtholyoke/docker-data-science-environment/wiki/Every-day-work-with-JupyterLab#r-package-requirements) for more details.
 - JupyterLab extensions are specified in `environment/jupyter-extensions.csv`. See [JupyterLab extension requirements](https://github.com/mtholyoke/docker-data-science-environment/wiki/Every-day-work-with-JupyterLab#jupyterlab-extensions) for more details.
 - Jupyter server configuration can be managed in `environment/jupyter_server_config.py`. You probably won't need to modify this, but it's good to know about.
-
-***
-
-# Need more help?
-
-While we endeavor to make this documentation as helpful as possible, sometimes documentation is not enough.
-
-- For assistance with a specific environment that uses this template repository, contact your project sponsor or lead researcher.
-
-- For assistance with the template repository, contact the [Academic Technologies department in LITS](https://lits.mtholyoke.edu/about-lits/departments/technology-infrastructure-systems-support/academic-technologies).
