@@ -14,7 +14,7 @@ While we endeavor to make this documentation as helpful as possible, sometimes d
 
 - For assistance with a specific environment that uses this template repository, contact your project sponsor or lead researcher.
 
-- LITS offers this standardized environment through collaboration with data science faculty at the College. User support is limited and users of this environment should be prepared to use widely available training materials, such as the LinkedIn Learning subscription available through LITS E-Resources, to get up to speed on Docker and JupyterHub as needed. [Issue reports](https://github.com/mtholyoke/docker-data-science-environment/issues) and [pull requests](https://github.com/mtholyoke/docker-data-science-environment/pulls) are welcome.
+- LITS offers this standardized environment through collaboration with Data Science faculty at the College. User support is limited and users of this environment should be prepared to use widely available training materials, such as the LinkedIn Learning subscription available through LITS E-Resources, to get up to speed on Docker and JupyterHub as needed. [Issue reports](https://github.com/mtholyoke/docker-data-science-environment/issues) and [pull requests](https://github.com/mtholyoke/docker-data-science-environment/pulls) are welcome.
 
 
 ***
