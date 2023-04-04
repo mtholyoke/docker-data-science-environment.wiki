@@ -35,3 +35,12 @@ You could use Docker Swarm/Kubernetes/etc to run multiple Docker _containers_ th
 Kubernetes and Docker Swarm are ways to orchestrate your containers and they automagically manage request loads and spin up/cull containers and their associated resources as needed.
 
 However, that level of complexity is likely unnecessary for this use.
+
+
+
+# Resourcing Docker
+
+You decide how much of your computer's resources (CPU, RAM, etc) are available to Docker. If you have Docker Desktop installed, you can adjust these limits in the Preferences, under Resources > Advanced. 
+
+You’ll need to consider how your own computer is resourced when you choose values. For reference, here is an example configuration. It shows 5 CPUs, 8.00 GB of RAM, and 4.00 GB of swap space.
+![Docker Desktop resource limits](https://user-images.githubusercontent.com/48217815/229814039-7d7821e6-8821-4e2c-80db-4c8b70ea82ce.png)
